@@ -1,0 +1,4 @@
+ids: V=10 F=12 Q=8 total=30
+all rows: binary criterion present; evidence paths exist; self-assessment yes
+BINARY-OK 30
+EXIT=0

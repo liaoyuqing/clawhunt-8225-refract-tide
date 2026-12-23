@@ -1,0 +1,1910 @@
+{
+  "version": 1,
+  "title": "折光潮汐",
+  "subtitle": "三色光、斜镜与分束棱镜的潮位解谜",
+  "authored": "2026-12-23",
+  "provenance": "Original level set designed for this task package. Layouts are produced by tools/author-levels.mjs from authored per-level constraints and frozen here; par and tide limits are proven by the BFS solver in 03-game/src/game/solver.js.",
+  "chapters": [
+    {
+      "id": "shallow",
+      "name": "浅湾",
+      "english": "THE SHALLOWS",
+      "line": "初见潮光 · 镜与水的第一课",
+      "accent": "#7fe3c4"
+    },
+    {
+      "id": "strait",
+      "name": "海峡",
+      "english": "THE STRAITS",
+      "line": "分流与暗礁 · 棱镜开始说话",
+      "accent": "#ffd58a"
+    },
+    {
+      "id": "abyss",
+      "name": "深渊",
+      "english": "THE ABYSS",
+      "line": "灯阵与潮心 · 在余量耗尽前",
+      "accent": "#a9b8ff"
+    }
+  ],
+  "levels": [
+    {
+      "id": "1-1",
+      "chapter": "shallow",
+      "name": "初光",
+      "size": 9,
+      "intro": "三束光第一次照进浅湾。把斜镜转到位，让红、绿、蓝各自找到灯标。",
+      "tideLimit": 7,
+      "par": 3,
+      "rating": {
+        "sMax": 3,
+        "aMax": 5
+      },
+      "sources": [
+        {
+          "c": 1,
+          "r": 8,
+          "color": "R",
+          "dir": "N"
+        },
+        {
+          "c": 5,
+          "r": 0,
+          "color": "G",
+          "dir": "S"
+        },
+        {
+          "c": 8,
+          "r": 6,
+          "color": "B",
+          "dir": "W"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 2,
+          "r": 7,
+          "color": "R"
+        },
+        {
+          "c": 3,
+          "r": 1,
+          "color": "G"
+        },
+        {
+          "c": 7,
+          "r": 0,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          2,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "optics": [
+        {
+          "c": 1,
+          "r": 7,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 7,
+          "r": 6,
+          "type": "mirror",
+          "initial": 0
+        }
+      ],
+      "design": {
+        "seed": 121372175,
+        "attempt": 1,
+        "initTry": 0,
+        "mirrors": 3,
+        "prisms": 0,
+        "slack": 4
+      },
+      "index": 1
+    },
+    {
+      "id": "1-2",
+      "chapter": "shallow",
+      "name": "回声浅滩",
+      "size": 9,
+      "intro": "潮水退去，镜面留下回声。先看清光要拐几个弯，再落手。",
+      "tideLimit": 8,
+      "par": 4,
+      "rating": {
+        "sMax": 4,
+        "aMax": 6
+      },
+      "sources": [
+        {
+          "c": 6,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 6,
+          "r": 8,
+          "color": "G",
+          "dir": "N"
+        },
+        {
+          "c": 3,
+          "r": 8,
+          "color": "B",
+          "dir": "N"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 8,
+          "r": 2,
+          "color": "R"
+        },
+        {
+          "c": 5,
+          "r": 5,
+          "color": "G"
+        },
+        {
+          "c": 2,
+          "r": 6,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "optics": [
+        {
+          "c": 6,
+          "r": 2,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 6,
+          "r": 5,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 3,
+          "r": 7,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 2,
+          "r": 7,
+          "type": "mirror",
+          "initial": 0
+        }
+      ],
+      "design": {
+        "seed": 122564292,
+        "attempt": 0,
+        "initTry": 0,
+        "mirrors": 4,
+        "prisms": 0,
+        "slack": 4
+      },
+      "index": 2
+    },
+    {
+      "id": "1-3",
+      "chapter": "shallow",
+      "name": "交汇的水道",
+      "size": 9,
+      "intro": "三条光路在窄水道里擦肩而过。它们互不抵消，却共用同一份潮位。",
+      "tideLimit": 8,
+      "par": 4,
+      "rating": {
+        "sMax": 4,
+        "aMax": 6
+      },
+      "sources": [
+        {
+          "c": 3,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 3,
+          "r": 8,
+          "color": "G",
+          "dir": "N"
+        },
+        {
+          "c": 8,
+          "r": 7,
+          "color": "B",
+          "dir": "W"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 8,
+          "r": 1,
+          "color": "R"
+        },
+        {
+          "c": 4,
+          "r": 6,
+          "color": "G"
+        },
+        {
+          "c": 7,
+          "r": 8,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "optics": [
+        {
+          "c": 3,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 3,
+          "r": 7,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 7,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 6,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 7,
+          "r": 7,
+          "type": "mirror",
+          "initial": 0
+        }
+      ],
+      "design": {
+        "seed": 123972253,
+        "attempt": 1,
+        "initTry": 0,
+        "mirrors": 5,
+        "prisms": 0,
+        "slack": 4
+      },
+      "index": 3
+    },
+    {
+      "id": "1-4",
+      "chapter": "shallow",
+      "name": "棱镜初醒",
+      "size": 9,
+      "intro": "第一枚分束棱镜醒来：光会继续直行，也会从侧面分出一束同色支光。",
+      "tideLimit": 9,
+      "par": 5,
+      "rating": {
+        "sMax": 5,
+        "aMax": 7
+      },
+      "sources": [
+        {
+          "c": 8,
+          "r": 1,
+          "color": "R",
+          "dir": "W"
+        },
+        {
+          "c": 0,
+          "r": 2,
+          "color": "G",
+          "dir": "E"
+        },
+        {
+          "c": 4,
+          "r": 0,
+          "color": "B",
+          "dir": "S"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 7,
+          "r": 0,
+          "color": "R"
+        },
+        {
+          "c": 2,
+          "r": 3,
+          "color": "G"
+        },
+        {
+          "c": 6,
+          "r": 4,
+          "color": "B"
+        },
+        {
+          "c": 8,
+          "r": 3,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          0,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "optics": [
+        {
+          "c": 7,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 2,
+          "r": 2,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 4,
+          "r": 3,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 6,
+          "r": 3,
+          "type": "prism",
+          "initial": 2
+        }
+      ],
+      "design": {
+        "seed": 125164370,
+        "attempt": 0,
+        "initTry": 0,
+        "mirrors": 3,
+        "prisms": 1,
+        "slack": 4
+      },
+      "index": 4
+    },
+    {
+      "id": "2-1",
+      "chapter": "strait",
+      "name": "分流",
+      "size": 10,
+      "intro": "一枚棱镜不够，要让它朝向正确的侧面，才够点亮两座同色灯标。",
+      "tideLimit": 9,
+      "par": 5,
+      "rating": {
+        "sMax": 5,
+        "aMax": 7
+      },
+      "sources": [
+        {
+          "c": 2,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 9,
+          "r": 6,
+          "color": "G",
+          "dir": "W"
+        },
+        {
+          "c": 8,
+          "r": 0,
+          "color": "B",
+          "dir": "S"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 4,
+          "r": 1,
+          "color": "R"
+        },
+        {
+          "c": 8,
+          "r": 9,
+          "color": "G"
+        },
+        {
+          "c": 6,
+          "r": 5,
+          "color": "G"
+        },
+        {
+          "c": 7,
+          "r": 0,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "optics": [
+        {
+          "c": 2,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 8,
+          "r": 6,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 6,
+          "r": 6,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 8,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 7,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        }
+      ],
+      "design": {
+        "seed": 225567382,
+        "attempt": 0,
+        "initTry": 1,
+        "mirrors": 4,
+        "prisms": 1,
+        "slack": 4
+      },
+      "index": 5
+    },
+    {
+      "id": "2-2",
+      "chapter": "strait",
+      "name": "暗礁回廊",
+      "size": 10,
+      "intro": "黑色礁石吞没所有光。绕开它们，别让任何一束光半途熄灭。",
+      "tideLimit": 10,
+      "par": 6,
+      "rating": {
+        "sMax": 6,
+        "aMax": 8
+      },
+      "sources": [
+        {
+          "c": 6,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 9,
+          "r": 6,
+          "color": "G",
+          "dir": "W"
+        },
+        {
+          "c": 0,
+          "r": 3,
+          "color": "B",
+          "dir": "E"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 6,
+          "r": 3,
+          "color": "R"
+        },
+        {
+          "c": 8,
+          "r": 9,
+          "color": "G"
+        },
+        {
+          "c": 0,
+          "r": 2,
+          "color": "B"
+        },
+        {
+          "c": 1,
+          "r": 0,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "optics": [
+        {
+          "c": 6,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 3,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 8,
+          "r": 6,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 1,
+          "r": 3,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 1,
+          "r": 2,
+          "type": "prism",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 227183268,
+        "attempt": 2,
+        "initTry": 0,
+        "mirrors": 5,
+        "prisms": 1,
+        "slack": 4
+      },
+      "index": 6
+    },
+    {
+      "id": "2-3",
+      "chapter": "strait",
+      "name": "双潮闸",
+      "size": 10,
+      "intro": "两枚棱镜把海峡分成四道细流。预算只够你试错几步，想好再转。",
+      "tideLimit": 12,
+      "par": 8,
+      "rating": {
+        "sMax": 8,
+        "aMax": 10
+      },
+      "sources": [
+        {
+          "c": 7,
+          "r": 9,
+          "color": "R",
+          "dir": "N"
+        },
+        {
+          "c": 2,
+          "r": 9,
+          "color": "G",
+          "dir": "N"
+        },
+        {
+          "c": 6,
+          "r": 0,
+          "color": "B",
+          "dir": "S"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 8,
+          "r": 9,
+          "color": "R"
+        },
+        {
+          "c": 9,
+          "r": 8,
+          "color": "R"
+        },
+        {
+          "c": 2,
+          "r": 6,
+          "color": "G"
+        },
+        {
+          "c": 1,
+          "r": 4,
+          "color": "G"
+        },
+        {
+          "c": 1,
+          "r": 1,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "optics": [
+        {
+          "c": 7,
+          "r": 8,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 8,
+          "r": 8,
+          "type": "prism",
+          "initial": 3
+        },
+        {
+          "c": 2,
+          "r": 8,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 8,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 6,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 6,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 228438737,
+        "attempt": 9,
+        "initTry": 1,
+        "mirrors": 4,
+        "prisms": 2,
+        "slack": 4
+      },
+      "index": 7
+    },
+    {
+      "id": "2-4",
+      "chapter": "strait",
+      "name": "旋涡之眼",
+      "size": 10,
+      "intro": "光在镜阵里打转时，会让它安静停下。别把潮位浪费在循环上。",
+      "tideLimit": 11,
+      "par": 7,
+      "rating": {
+        "sMax": 7,
+        "aMax": 9
+      },
+      "sources": [
+        {
+          "c": 5,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 0,
+          "r": 7,
+          "color": "G",
+          "dir": "E"
+        },
+        {
+          "c": 3,
+          "r": 9,
+          "color": "B",
+          "dir": "N"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 4,
+          "r": 0,
+          "color": "R"
+        },
+        {
+          "c": 1,
+          "r": 1,
+          "color": "R"
+        },
+        {
+          "c": 3,
+          "r": 5,
+          "color": "G"
+        },
+        {
+          "c": 2,
+          "r": 2,
+          "color": "G"
+        },
+        {
+          "c": 5,
+          "r": 7,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          8,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "optics": [
+        {
+          "c": 5,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 4,
+          "r": 1,
+          "type": "prism",
+          "initial": 2
+        },
+        {
+          "c": 2,
+          "r": 7,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 2,
+          "r": 6,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 1,
+          "r": 6,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 5,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 2,
+          "r": 5,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 3,
+          "r": 7,
+          "type": "mirror",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 230349657,
+        "attempt": 23,
+        "initTry": 0,
+        "mirrors": 6,
+        "prisms": 2,
+        "slack": 4
+      },
+      "index": 8
+    },
+    {
+      "id": "3-1",
+      "chapter": "abyss",
+      "name": "深潮之门",
+      "size": 11,
+      "intro": "十一格的海面，三色光与两枚棱镜。从这里开始，余量收紧。",
+      "tideLimit": 12,
+      "par": 8,
+      "rating": {
+        "sMax": 8,
+        "aMax": 10
+      },
+      "sources": [
+        {
+          "c": 10,
+          "r": 3,
+          "color": "R",
+          "dir": "W"
+        },
+        {
+          "c": 6,
+          "r": 0,
+          "color": "G",
+          "dir": "S"
+        },
+        {
+          "c": 0,
+          "r": 5,
+          "color": "B",
+          "dir": "E"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 10,
+          "r": 4,
+          "color": "R"
+        },
+        {
+          "c": 8,
+          "r": 3,
+          "color": "R"
+        },
+        {
+          "c": 7,
+          "r": 2,
+          "color": "G"
+        },
+        {
+          "c": 0,
+          "r": 6,
+          "color": "B"
+        },
+        {
+          "c": 7,
+          "r": 6,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          8,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "optics": [
+        {
+          "c": 9,
+          "r": 3,
+          "type": "prism",
+          "initial": 0
+        },
+        {
+          "c": 9,
+          "r": 4,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 6,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 7,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 1,
+          "r": 5,
+          "type": "prism",
+          "initial": 3
+        },
+        {
+          "c": 2,
+          "r": 5,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 2,
+          "r": 6,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 6,
+          "type": "mirror",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 331178469,
+        "attempt": 1,
+        "initTry": 3,
+        "mirrors": 6,
+        "prisms": 2,
+        "slack": 4
+      },
+      "index": 9
+    },
+    {
+      "id": "3-2",
+      "chapter": "abyss",
+      "name": "镜廊回响",
+      "size": 11,
+      "intro": "镜子多了一面，最短的路却未必更长。先找那条不需要多转的路。",
+      "tideLimit": 15,
+      "par": 11,
+      "rating": {
+        "sMax": 11,
+        "aMax": 13
+      },
+      "sources": [
+        {
+          "c": 2,
+          "r": 10,
+          "color": "R",
+          "dir": "N"
+        },
+        {
+          "c": 10,
+          "r": 4,
+          "color": "G",
+          "dir": "W"
+        },
+        {
+          "c": 4,
+          "r": 0,
+          "color": "B",
+          "dir": "S"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 1,
+          "r": 7,
+          "color": "R"
+        },
+        {
+          "c": 3,
+          "r": 8,
+          "color": "R"
+        },
+        {
+          "c": 7,
+          "r": 1,
+          "color": "G"
+        },
+        {
+          "c": 6,
+          "r": 3,
+          "color": "G"
+        },
+        {
+          "c": 3,
+          "r": 0,
+          "color": "B"
+        },
+        {
+          "c": 0,
+          "r": 1,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "optics": [
+        {
+          "c": 2,
+          "r": 9,
+          "type": "prism",
+          "initial": 3
+        },
+        {
+          "c": 3,
+          "r": 9,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 2,
+          "r": 8,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 8,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 8,
+          "r": 4,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 8,
+          "r": 3,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 7,
+          "r": 3,
+          "type": "prism",
+          "initial": 2
+        },
+        {
+          "c": 4,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 3,
+          "r": 1,
+          "type": "prism",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 332679427,
+        "attempt": 39,
+        "initTry": 0,
+        "mirrors": 6,
+        "prisms": 3,
+        "slack": 4
+      },
+      "index": 10
+    },
+    {
+      "id": "3-3",
+      "chapter": "abyss",
+      "name": "夜航灯阵",
+      "size": 11,
+      "intro": "灯标散落在棋盘各处。同色的灯，要由同一束光分给它们。",
+      "tideLimit": 14,
+      "par": 10,
+      "rating": {
+        "sMax": 10,
+        "aMax": 12
+      },
+      "sources": [
+        {
+          "c": 7,
+          "r": 10,
+          "color": "R",
+          "dir": "N"
+        },
+        {
+          "c": 7,
+          "r": 0,
+          "color": "G",
+          "dir": "S"
+        },
+        {
+          "c": 4,
+          "r": 0,
+          "color": "B",
+          "dir": "S"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 4,
+          "r": 8,
+          "color": "R"
+        },
+        {
+          "c": 7,
+          "r": 8,
+          "color": "R"
+        },
+        {
+          "c": 10,
+          "r": 4,
+          "color": "G"
+        },
+        {
+          "c": 9,
+          "r": 5,
+          "color": "G"
+        },
+        {
+          "c": 3,
+          "r": 2,
+          "color": "B"
+        },
+        {
+          "c": 5,
+          "r": 0,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          3,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "optics": [
+        {
+          "c": 7,
+          "r": 9,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 6,
+          "r": 9,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 6,
+          "r": 8,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 7,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 9,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 9,
+          "r": 4,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 4,
+          "r": 1,
+          "type": "prism",
+          "initial": 3
+        },
+        {
+          "c": 4,
+          "r": 2,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 5,
+          "r": 1,
+          "type": "mirror",
+          "initial": 0
+        }
+      ],
+      "design": {
+        "seed": 334612073,
+        "attempt": 81,
+        "initTry": 0,
+        "mirrors": 6,
+        "prisms": 3,
+        "slack": 4
+      },
+      "index": 11
+    },
+    {
+      "id": "3-4",
+      "chapter": "abyss",
+      "name": "折光潮汐",
+      "size": 11,
+      "intro": "最后一夜：让所有灯标亮起，把潮位留在海面上。",
+      "tideLimit": 16,
+      "par": 12,
+      "rating": {
+        "sMax": 12,
+        "aMax": 14
+      },
+      "sources": [
+        {
+          "c": 6,
+          "r": 0,
+          "color": "R",
+          "dir": "S"
+        },
+        {
+          "c": 0,
+          "r": 2,
+          "color": "G",
+          "dir": "E"
+        },
+        {
+          "c": 4,
+          "r": 10,
+          "color": "B",
+          "dir": "N"
+        }
+      ],
+      "beacons": [
+        {
+          "c": 4,
+          "r": 2,
+          "color": "R"
+        },
+        {
+          "c": 8,
+          "r": 0,
+          "color": "R"
+        },
+        {
+          "c": 1,
+          "r": 7,
+          "color": "G"
+        },
+        {
+          "c": 3,
+          "r": 5,
+          "color": "G"
+        },
+        {
+          "c": 2,
+          "r": 10,
+          "color": "B"
+        },
+        {
+          "c": 3,
+          "r": 8,
+          "color": "B"
+        }
+      ],
+      "rocks": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "optics": [
+        {
+          "c": 6,
+          "r": 1,
+          "type": "prism",
+          "initial": 2
+        },
+        {
+          "c": 4,
+          "r": 1,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 6,
+          "r": 3,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 8,
+          "r": 3,
+          "type": "mirror",
+          "initial": 1
+        },
+        {
+          "c": 1,
+          "r": 2,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 1,
+          "r": 5,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 4,
+          "r": 9,
+          "type": "mirror",
+          "initial": 0
+        },
+        {
+          "c": 3,
+          "r": 9,
+          "type": "prism",
+          "initial": 1
+        },
+        {
+          "c": 2,
+          "r": 9,
+          "type": "mirror",
+          "initial": 1
+        }
+      ],
+      "design": {
+        "seed": 336433853,
+        "attempt": 109,
+        "initTry": 2,
+        "mirrors": 6,
+        "prisms": 3,
+        "slack": 4
+      },
+      "index": 12
+    }
+  ]
+}

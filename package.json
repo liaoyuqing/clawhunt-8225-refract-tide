@@ -1,0 +1,26 @@
+{
+  "name": "refract-tide-package",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Refract Tide (折光潮汐): original light-routing puzzle game and visual-coding task package",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --config vite.config.js",
+    "build": "vite build --config vite.config.js",
+    "preview": "vite preview --config vite.config.js",
+    "serve": "vite preview --config vite.config.js",
+    "test": "vitest run --config vitest.config.js",
+    "unit": "vitest run --config vitest.config.js",
+    "test:e2e": "vite build --config vite.config.js && playwright test --config playwright.config.js",
+    "play": "vite build --config vite.config.js && playwright test --config playwright.config.js",
+    "levels:check": "node tools/author-levels.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "vite": "6.4.1",
+    "vitest": "3.2.4"
+  }
+}

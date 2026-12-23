@@ -1,0 +1,6 @@
+signals=canvas_2d,procedural_renderer,rules_and_optics,win_lose_scoring,procedural_audio,local_storage
+pack=title_present chapters=3 levels=12 unique_layouts=12
+runtime_external_urls=0 runtime_binary_media=0 third_party_creative_assets=0
+original_cc_by_records=10 bundled_fonts=7 reference_images=6
+genre=web_game levels=12 reused=0
+EXIT=0

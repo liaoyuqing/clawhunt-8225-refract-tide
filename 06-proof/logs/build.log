@@ -1,0 +1,21 @@
+
+> refract-tide-package@1.0.0 build
+> vite build --config vite.config.js
+
+vite v6.4.1 building for production...
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist/index.html                                       11.81 kB │ gzip:  4.15 kB
+../dist/assets/outfit-latin-500-normal-DKnIMDSk.woff2    13.53 kB
+../dist/assets/outfit-latin-400-normal-BGsTXAXT.woff2    14.03 kB
+../dist/assets/outfit-latin-700-normal-Cu9v6i1X.woff2    14.06 kB
+../dist/assets/outfit-latin-600-normal-B7SfZ07L.woff2    14.14 kB
+../dist/assets/fraunces-latin-400-normal-6IfK1voy.woff2  17.97 kB
+../dist/assets/fraunces-latin-600-normal-BAyo8ngR.woff2  18.10 kB
+../dist/assets/fraunces-latin-700-normal-Bzln1y2v.woff2  18.26 kB
+../dist/assets/index-5y2GwkUg.css                        24.83 kB │ gzip:  6.24 kB
+../dist/assets/index-CpmJljl-.js                         43.76 kB │ gzip: 14.80 kB
+✓ built in 261ms
+EXIT=0

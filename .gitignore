@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+06-proof/playwright-artifacts/
+__pycache__/
+.vite/
+*.pyc

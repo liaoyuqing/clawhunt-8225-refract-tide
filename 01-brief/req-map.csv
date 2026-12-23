@@ -1,0 +1,21 @@
+需求ID,最终要求,来源,主要实现,验证证据
+R01,一仓库四部分题包（原始需求/输入素材/可运行参考成品/rubric）,订单AC1;CR-02,01-brief+02-materials+03-game+04-rubric,tools/verify_pack.py;06-proof/ac1-pack.txt
+R02,12关分3章/每章4关/9-10-11阶棋盘,CR-02,levels.json;main.js关卡地图,levels.test.js;E2E关卡地图
+R03,红绿蓝三色与同色点亮/异色吸收,CR-01,engine.js;renderer.js,engine.test.js;E2E冷启动
+R04,平镜/棱镜可点击旋转且只计有效操作,CR-01;CR-03,session.js;main.js,engine.test.js;session.test.js;E2E非镜片点击
+R05,每关潮位上限/耗尽失败并冻结/重开,CR-01;CR-03,session.js;main.js,E2E潮位耗尽与重开
+R06,12关全部经求解可解且par为最短步数,CR-02;CR-03,solver.js;tools/author-levels.mjs,levels.test.js;rating-witness.mjs
+R07,S/A/B三级均有可达见证且评级阈值正确,CR-03,witness.js;scoring.js,levels.test.js;rating-witness.mjs
+R08,计分公式100灯+20余潮-5撤销实时重算,CR-03,scoring.js;main.js,scoring.test.js;E2E过关/撤销
+R09,撤销恢复上次朝向与步数并累计撤销次数,CR-03,session.js;main.js,session.test.js;E2E撤销
+R10,localStorage续玩/最佳记录/恢复校验,CR-03,storage.js;session.js;main.js,storage.test.js;session.test.js;E2E刷新续玩
+R11,6张自绘PNG+SVG参考图与说明,CR-02,tools/build-materials.mjs;02-materials,audit_license.py;materials/README
+R12,原始委托与三份变更单并保留演进,订单AC1;提案,01-brief,verify_pack.py;audit_rubric.py
+R13,30项三方面是/否rubric,订单AC3;提案,04-rubric/checklist.md,audit_rubric.py;06-proof/ac3-rubric.txt
+R14,资产登记/许可证/训练与改写授权/哈希,订单AC4;CR-03,05-license/asset-register.csv;sha256.txt;licenses,audit_license.py;06-proof/ac4-license.txt
+R15,原创且属于网页游戏题型/有规则胜负分数完整关卡,订单AC5,03-game;levels.json,audit_origin.py;E2E
+R16,键盘方向键选择/Enter空格转动/Z撤销与可见焦点,CR-03,main.js;styles.css,E2E键盘
+R17,1440与375宽无横向溢出且可操作,CR-03;提案,styles.css;main.js,E2E桌面与375手机截图
+R18,prefers-reduced-motion降级,CR-03,main.js;renderer.js,截图/E2E用reducedMotion;代码审阅
+R19,规则/结算/地图/ARIA live语义反馈,CR-03,index.html;main.js,E2E规则与地图;截图
+R20,Node20+锁依赖/本地字体/无后端无密钥,提案;CR-03,package-lock.json;.nvmrc;fonts,verify_pack.py;audit_license.py

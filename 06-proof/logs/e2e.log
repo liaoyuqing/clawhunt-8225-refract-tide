@@ -1,0 +1,42 @@
+
+> refract-tide-package@1.0.0 test:e2e
+> vite build --config vite.config.js && playwright test --config playwright.config.js
+
+vite v6.4.1 building for production...
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist/index.html                                       11.81 kB │ gzip:  4.15 kB
+../dist/assets/outfit-latin-500-normal-DKnIMDSk.woff2    13.53 kB
+../dist/assets/outfit-latin-400-normal-BGsTXAXT.woff2    14.03 kB
+../dist/assets/outfit-latin-700-normal-Cu9v6i1X.woff2    14.06 kB
+../dist/assets/outfit-latin-600-normal-B7SfZ07L.woff2    14.14 kB
+../dist/assets/fraunces-latin-400-normal-6IfK1voy.woff2  17.97 kB
+../dist/assets/fraunces-latin-600-normal-BAyo8ngR.woff2  18.10 kB
+../dist/assets/fraunces-latin-700-normal-Bzln1y2v.woff2  18.26 kB
+../dist/assets/index-5y2GwkUg.css                        24.83 kB │ gzip:  6.24 kB
+../dist/assets/index-CpmJljl-.js                         43.76 kB │ gzip: 14.80 kB
+✓ built in 270ms
+npm.cmd : [WebServer] (node:24384) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+所在位置 行:1 字符: 347
++ ... ght-artifacts' -Recurse -Force }; & npm.cmd run test:e2e 2>&1 | Tee-O ...
++                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] (no... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:32740) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e\game.spec.js:53:1 › cold boot: level 1-1 renders on Canvas and exposes the rules (7.2s)
+  ok 2 tests\e2e\game.spec.js:97:1 › clicking the par solution wins level 1-1 with an S rank and persists the best (4.1s)
+  ok 3 tests\e2e\game.spec.js:146:1 › exhausting the tide fails, undo returns a turn, and restart clears the attempt (3.5s)
+  ok 4 tests\e2e\game.spec.js:186:1 › an unfinished turn survives reload, and the three-chapter map navigates to 3-4 (10.9s)
+  ok 5 tests\e2e\game.spec.js:227:1 › keyboard cursor rotation, Z undo, non-optic clicks and restart are free of side effects (3.6s)
+  ok 6 tests\e2e\game.spec.js:262:3 › mobile 375x812 › the game fits a phone viewport, stays playable by pointer, and does not scroll sideways (1.9s)
+
+  6 passed (37.1s)
+EXIT=0

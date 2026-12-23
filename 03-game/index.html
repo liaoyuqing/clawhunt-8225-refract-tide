@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="折光潮汐：一款原创的 Canvas 2D 光路解谜网页游戏。转动斜镜与分束棱镜，让红、绿、蓝三色光在潮位耗尽前同时抵达各自的灯标。" />
+    <meta name="theme-color" content="#071c27" />
+    <title>折光潮汐 · Refract Tide</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <div id="app" data-level="1-1" data-chapter="shallow" data-state="playing">
+      <header class="topbar">
+        <div class="brand" aria-label="折光潮汐 Refract Tide">
+          <svg class="brand-glyph" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 3 45 24 24 45 3 24Z" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.55" />
+            <path d="M24 10 38 24 24 38 10 24Z" fill="none" stroke="currentColor" stroke-width="1.4" />
+            <path d="M8 29c5-4 10-4 15 0s10 4 17 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="24" cy="24" r="2.4" fill="currentColor" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-cn">折光潮汐</span>
+            <span class="brand-en">REFRACT TIDE</span>
+          </div>
+        </div>
+        <nav class="top-actions" aria-label="游戏功能">
+          <button id="sound-btn" class="ghost-btn small" type="button" aria-pressed="false">声音 · 开</button>
+          <button id="rules-btn" class="ghost-btn small" type="button">规则</button>
+          <button id="levels-btn" class="solid-btn small" type="button"><span>关卡地图</span><span aria-hidden="true"> ◇</span></button>
+        </nav>
+      </header>
+
+      <main class="stage">
+        <section class="board-column" aria-labelledby="level-name">
+          <div class="board-heading">
+            <span class="chapter-tag"><i aria-hidden="true"></i><span id="chapter-name">浅湾</span><em id="chapter-en">THE SHALLOWS</em></span>
+            <span class="level-position">关卡 <b id="level-index">01</b> <span>/ 12</span></span>
+          </div>
+          <div class="board-shell">
+            <canvas id="board" tabindex="0" role="application" aria-label="折光潮汐棋盘。方向键选格，Enter 或空格转动镜片，Z 撤销。"></canvas>
+          </div>
+          <div class="board-meta">
+            <span class="meta-hint">轻触镜片 · 顺时针旋转 90° · 每次耗 1 潮位</span>
+            <span class="meta-keys" aria-hidden="true"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> 选格 <kbd>Enter</kbd> 转动 <kbd>Z</kbd> 撤销</span>
+          </div>
+          <div class="legend-row" aria-label="图例">
+            <span><i class="glyph glyph-mirror">╱</i> 平镜 <small>点击翻转 ╱ ↔ ╲</small></span>
+            <span><i class="glyph glyph-prism">◇</i> 分束棱镜 <small>主光直行 · 支光按朝向分束</small></span>
+            <span><i class="glyph glyph-beacon">● ▲ ◆</i> 灯标 <small>只有同色光能点亮</small></span>
+          </div>
+        </section>
+
+        <aside class="hud" aria-label="本关信息与操作">
+          <p class="hud-eyebrow" id="hud-eyebrow">CHAPTER I · 浅湾 · LEVEL 01</p>
+          <h1 id="level-name">初光</h1>
+          <p class="level-intro" id="level-intro"></p>
+
+          <section class="tide-card" id="tide-card" aria-labelledby="tide-label">
+            <div class="tide-top">
+              <span class="label" id="tide-label">潮位余量 <em>TIDE RESERVE</em></span>
+              <strong id="tide-count">6 / 6</strong>
+            </div>
+            <div class="tide-pips" id="tide-pips" role="img" aria-label="潮位"></div>
+            <div class="tide-caption"><span>每转一次 −1</span><span id="tide-note">耗尽即失败 · 撤销可退回</span></div>
+          </section>
+
+          <section class="metrics" aria-label="本局状态">
+            <div class="metric">
+              <span class="metric-label">亮灯 <em>BEACONS</em></span>
+              <strong id="lit-count">0 / 3</strong>
+              <small class="lit-dots" id="lit-dots" aria-hidden="true"></small>
+            </div>
+            <div class="metric">
+              <span class="metric-label">已转 <em>TURNS</em></span>
+              <strong id="steps-count">0</strong>
+              <small id="par-line">par 3 · A ≤ 5</small>
+            </div>
+            <div class="metric metric-score">
+              <span class="metric-label">当前得分 <em>SCORE</em></span>
+              <strong id="score-value">300</strong>
+              <small>100×亮灯 + 20×余潮 − 5×撤销</small>
+            </div>
+          </section>
+
+          <section class="best-card" aria-label="最佳记录">
+            <div>
+              <span class="label">最佳记录 <em>PERSONAL BEST</em></span>
+              <p id="best-line">尚未点亮这座棋盘</p>
+            </div>
+            <div class="best-badge" id="best-rating" data-rating="none" aria-label="最佳评级">—</div>
+          </section>
+
+          <div class="actions">
+            <button class="action-btn secondary" id="undo-btn" type="button"><span aria-hidden="true">↶</span> 撤销 <kbd>Z</kbd> <span class="undo-count" id="undo-count" aria-label="已撤销次数">0</span></button>
+            <button class="action-btn secondary" id="restart-btn" type="button"><span aria-hidden="true">↺</span> 重开</button>
+          </div>
+
+          <section id="status-banner" class="status-banner" role="status" hidden>
+            <div>
+              <strong>潮位耗尽，灯还没全亮</strong>
+              <p id="fail-detail"></p>
+            </div>
+            <div class="banner-actions">
+              <button id="fail-undo-btn" type="button" class="mini-btn">撤销一步</button>
+              <button id="fail-restart-btn" type="button" class="mini-btn ghost">重开本关</button>
+            </div>
+          </section>
+
+          <p class="hud-footnote">S = 步数不超 par · A = 步数不超 A 线 · B = 其余过关</p>
+        </aside>
+      </main>
+
+      <footer class="site-foot">
+        <span>原创光路解谜 · 12 关 · 3 章</span>
+        <span>无账号 · 无后端 · 进度只存在本机</span>
+      </footer>
+
+      <dialog id="rules-dialog" class="sheet" aria-labelledby="rules-title">
+        <div class="sheet-head">
+          <div>
+            <p class="sheet-eyebrow">HOW TO READ THE TIDE</p>
+            <h2 id="rules-title">折光者手记</h2>
+          </div>
+          <button class="icon-btn" id="rules-close" type="button" aria-label="合上手记">×</button>
+        </div>
+        <div class="rules-grid">
+          <article class="rule-card">
+            <span class="rule-num">01</span>
+            <h3>目标</h3>
+            <p>在潮位耗尽之前，让棋盘上的<strong>所有灯标</strong>同时亮起。红、绿、蓝三色灯标各有自己的形状：圆、三角与菱形。</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-num">02</span>
+            <h3>转动镜片</h3>
+            <p>点击或轻触平镜、分束棱镜，它们会<strong>顺时针旋转 90°</strong>，每次消耗 1 点潮位。平镜在两个朝向间翻转；棱镜有四个朝向，每转一次，分束方向以主光为参照顺时针转 90°。</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-num">03</span>
+            <h3>光怎样走</h3>
+            <p>光从光源出发逐格直行；平镜把光折转 90°。棱镜让<strong>主光继续直行</strong>，同时分出一束<strong>同色支光</strong>。以主光前进方向为准，棱镜每顺时针转一次，支光依次为：右转 90°、正对折返、左转 90°、与主光同向（同向时不另分束）。镜面带箭头的图示会按第一束入射光显示当前分束方向。</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-num">04</span>
+            <h3>谁吸收光</h3>
+            <p>礁石、任何光源、以及灯标都会吸收光。灯标被同色光照亮后保持亮着；异色光照上去不会点亮。光路若进入循环，会在同一格、同一方向、同一颜色再次出现时被安全截断。</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-num">05</span>
+            <h3>胜负与计分</h3>
+            <p>所有灯标亮起即过关；潮位归零而仍有灯未亮即失败，此时只能撤销或重开。分数 = <strong>100×亮灯数 + 20×剩余潮位 − 5×撤销次数</strong>。S 需步数 ≤ par；A 需步数 ≤ A 线；其余过关为 B。</p>
+          </article>
+          <article class="rule-card rule-card-accent">
+            <span class="rule-num">06</span>
+            <h3>触屏与键盘</h3>
+            <p>触屏直接轻触镜片。键盘用方向键在棋盘上移动光标，<kbd>Enter</kbd> 或 <kbd>空格</kbd> 转动；<kbd>Z</kbd> 撤销上一步。点到不是镜片的格子不会扣除潮位。</p>
+          </article>
+        </div>
+        <div class="sheet-foot"><button class="solid-btn wide" id="rules-ok" type="button">继续探索</button></div>
+      </dialog>
+
+      <dialog id="levels-dialog" class="sheet wide-sheet" aria-labelledby="levels-title">
+        <div class="sheet-head">
+          <div>
+            <p class="sheet-eyebrow">TWELVE LIGHTS · THREE CHAPTERS</p>
+            <h2 id="levels-title">关卡地图</h2>
+          </div>
+          <button class="icon-btn" id="levels-close" type="button" aria-label="关闭关卡地图">×</button>
+        </div>
+        <p class="sheet-lead">十二座逐关设计的棋盘依次从 9×9 延伸到 11×11。所有关卡都可自由进入；每关独立记录最佳评级、最高分与未完成的断点。</p>
+        <div id="level-grid" class="level-grid"></div>
+        <div class="sheet-foot"><button class="ghost-btn wide" id="levels-done" type="button">回到棋盘</button></div>
+      </dialog>
+
+      <dialog id="win-modal" class="win-dialog" aria-labelledby="win-title">
+        <div class="win-inner">
+          <p class="sheet-eyebrow">TIDE ALIGNED · 过关</p>
+          <div class="win-medal" id="win-rating" data-rating="S">S</div>
+          <h2 id="win-title">潮汐与你同频</h2>
+          <p class="win-sub" id="win-sub">所有灯标都亮了。</p>
+          <div class="win-score">
+            <span class="label">本局得分 <em>SCORE</em></span>
+            <strong id="win-score">0</strong>
+            <small id="win-breakdown"></small>
+          </div>
+          <dl class="win-stats">
+            <div><dt>步数</dt><dd id="win-steps">0</dd></div>
+            <div><dt>本关 par</dt><dd id="win-par">0</dd></div>
+            <div><dt>撤销</dt><dd id="win-undo">0</dd></div>
+            <div><dt>最佳</dt><dd id="win-best">S</dd></div>
+          </dl>
+          <div class="win-actions">
+            <button class="solid-btn wide" id="win-next" type="button">下一关</button>
+            <div class="win-row">
+              <button class="ghost-btn flex" id="win-replay" type="button">再玩一次</button>
+              <button class="ghost-btn flex" id="win-levels" type="button">关卡地图</button>
+            </div>
+          </div>
+        </div>
+      </dialog>
+
+      <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

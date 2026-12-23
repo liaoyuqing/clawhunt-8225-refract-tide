@@ -1,0 +1,2815 @@
+{
+  "generatedBy": "tools/rating-witness.mjs",
+  "levels": [
+    {
+      "id": "1-1",
+      "name": "初光",
+      "size": 9,
+      "par": 3,
+      "tideLimit": 7,
+      "rating": {
+        "sMax": 3,
+        "aMax": 5
+      },
+      "solverPar": 3,
+      "shortestPath": [
+        0,
+        1,
+        2
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 3,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 7,
+              "r": 6
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 5,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 7,
+              "r": 6
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 7,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 1,
+              "r": 7
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 7,
+              "r": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1-2",
+      "name": "回声浅滩",
+      "size": 9,
+      "par": 4,
+      "tideLimit": 8,
+      "rating": {
+        "sMax": 4,
+        "aMax": 6
+      },
+      "solverPar": 4,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 4,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 5
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 6,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 5
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 8,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 2
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 5
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1-3",
+      "name": "交汇的水道",
+      "size": 9,
+      "par": 4,
+      "tideLimit": 8,
+      "rating": {
+        "sMax": 4,
+        "aMax": 6
+      },
+      "solverPar": 4,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 4,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 5,
+              "r": 6
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 6,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 5,
+              "r": 6
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 8,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 7
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 5,
+              "r": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1-4",
+      "name": "棱镜初醒",
+      "size": 9,
+      "par": 5,
+      "tideLimit": 9,
+      "rating": {
+        "sMax": 5,
+        "aMax": 7
+      },
+      "solverPar": 5,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3,
+        3
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 5,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 2,
+              "r": 2
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 4,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 7,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 2,
+              "r": 2
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 4,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 9,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 2,
+              "r": 2
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 4,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "prism",
+              "c": 6,
+              "r": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2-1",
+      "name": "分流",
+      "size": 10,
+      "par": 5,
+      "tideLimit": 9,
+      "rating": {
+        "sMax": 5,
+        "aMax": 7
+      },
+      "solverPar": 5,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 5,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 6
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 7,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 6
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 9,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 2,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 6
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2-2",
+      "name": "暗礁回廊",
+      "size": 10,
+      "par": 6,
+      "tideLimit": 10,
+      "rating": {
+        "sMax": 6,
+        "aMax": 8
+      },
+      "solverPar": 6,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 6,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 3
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 2
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 8,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 3
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 2
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 10,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 5,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 3
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2-3",
+      "name": "双潮闸",
+      "size": 10,
+      "par": 8,
+      "tideLimit": 12,
+      "rating": {
+        "sMax": 8,
+        "aMax": 10
+      },
+      "solverPar": 8,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 8,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 8
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 1,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 10,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 8
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 1,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 12,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 7,
+              "r": 8
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 8,
+              "r": 8
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 1,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2-4",
+      "name": "旋涡之眼",
+      "size": 10,
+      "par": 7,
+      "tideLimit": 11,
+      "rating": {
+        "sMax": 7,
+        "aMax": 9
+      },
+      "solverPar": 7,
+      "shortestPath": [
+        1,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 7,
+          "rating": "S",
+          "path": [
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 9,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 11,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "mirror",
+              "c": 5,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 7
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 3,
+              "r": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3-1",
+      "name": "深潮之门",
+      "size": 11,
+      "par": 8,
+      "tideLimit": 12,
+      "rating": {
+        "sMax": 8,
+        "aMax": 10
+      },
+      "solverPar": 8,
+      "shortestPath": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 8,
+          "rating": "S",
+          "path": [
+            0,
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 2,
+              "r": 6
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 10,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 2,
+              "r": 6
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 12,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 9,
+              "r": 3
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 2,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 2,
+              "r": 6
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 1,
+              "r": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3-2",
+      "name": "镜廊回响",
+      "size": 11,
+      "par": 11,
+      "tideLimit": 15,
+      "rating": {
+        "sMax": 11,
+        "aMax": 13
+      },
+      "solverPar": 11,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        6,
+        7,
+        8,
+        8,
+        8
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 11,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8,
+            8,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 8,
+              "r": 4
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 13,
+          "rating": "A",
+          "path": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8,
+            8,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 8,
+              "r": 4
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 15,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            6,
+            7,
+            8,
+            8,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 2,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 2,
+              "r": 8
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 8,
+              "r": 4
+            },
+            {
+              "id": 5,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 7,
+              "r": 3
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            },
+            {
+              "id": 8,
+              "type": "prism",
+              "c": 3,
+              "r": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3-3",
+      "name": "夜航灯阵",
+      "size": 11,
+      "par": 10,
+      "tideLimit": 14,
+      "rating": {
+        "sMax": 10,
+        "aMax": 12
+      },
+      "solverPar": 10,
+      "shortestPath": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6,
+        6,
+        7
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 10,
+          "rating": "S",
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 9,
+              "r": 1
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 2
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 12,
+          "rating": "A",
+          "path": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 9,
+              "r": 1
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 2
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 14,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 7,
+              "r": 9
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 6,
+              "r": 9
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 8
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 7,
+              "r": 1
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 9,
+              "r": 1
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 9,
+              "r": 4
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 6,
+              "type": "prism",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 7,
+              "type": "mirror",
+              "c": 4,
+              "r": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3-4",
+      "name": "折光潮汐",
+      "size": 11,
+      "par": 12,
+      "tideLimit": 16,
+      "rating": {
+        "sMax": 12,
+        "aMax": 14
+      },
+      "solverPar": 12,
+      "shortestPath": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        7,
+        8
+      ],
+      "witnesses": {
+        "sMax": {
+          "steps": 12,
+          "rating": "S",
+          "path": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7,
+            7,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 2
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 4,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 8,
+              "type": "mirror",
+              "c": 2,
+              "r": 9
+            }
+          ]
+        },
+        "aMax": {
+          "steps": 14,
+          "rating": "A",
+          "path": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7,
+            7,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 2
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 4,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 8,
+              "type": "mirror",
+              "c": 2,
+              "r": 9
+            }
+          ]
+        },
+        "tideLimit": {
+          "steps": 16,
+          "rating": "B",
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7,
+            7,
+            8
+          ],
+          "optics": [
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 0,
+              "type": "prism",
+              "c": 6,
+              "r": 1
+            },
+            {
+              "id": 1,
+              "type": "mirror",
+              "c": 4,
+              "r": 1
+            },
+            {
+              "id": 2,
+              "type": "mirror",
+              "c": 6,
+              "r": 3
+            },
+            {
+              "id": 3,
+              "type": "mirror",
+              "c": 8,
+              "r": 3
+            },
+            {
+              "id": 4,
+              "type": "mirror",
+              "c": 1,
+              "r": 2
+            },
+            {
+              "id": 5,
+              "type": "prism",
+              "c": 1,
+              "r": 5
+            },
+            {
+              "id": 6,
+              "type": "mirror",
+              "c": 4,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 7,
+              "type": "prism",
+              "c": 3,
+              "r": 9
+            },
+            {
+              "id": 8,
+              "type": "mirror",
+              "c": 2,
+              "r": 9
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

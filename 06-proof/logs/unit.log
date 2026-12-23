@@ -1,0 +1,20 @@
+
+> refract-tide-package@1.0.0 unit
+> vitest run --config vitest.config.js --reporter=default
+
+
+ RUN  v3.2.4 E:/AI接单/Clawhunt-5/delivery/work/8225/refract-tide
+
+ ✓ tests/unit/storage.test.js (5 tests) 4ms
+ ✓ tests/unit/engine.test.js (11 tests) 7ms
+ ✓ tests/unit/scoring.test.js (4 tests) 4ms
+ ✓ tests/unit/session.test.js (8 tests) 8ms
+ ✓ tests/unit/levels.test.js (6 tests) 441ms
+   ✓ level pack: authored content > proves that a legal first win exists at each of the S, A and B thresholds  358ms
+
+ Test Files  5 passed (5)
+      Tests  34 passed (34)
+   Start at  22:04:53
+   Duration  3.55s (transform 289ms, setup 0ms, collect 655ms, tests 464ms, environment 1ms, prepare 523ms)
+
+EXIT=0

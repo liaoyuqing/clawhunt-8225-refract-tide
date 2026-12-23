@@ -1,0 +1,4 @@
+rows=15 original_cc_by_4=10 licenses=Apache-2.0,CC-BY-4.0,MIT,OFL-1.1
+manifest_files=81 verified_hashes_and_manifest_coverage=true
+LICENSE-OK train=true remix=true rows=15
+EXIT=0
