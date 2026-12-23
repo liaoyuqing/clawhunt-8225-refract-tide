@@ -1,5 +1,5 @@
 sections=4 brief_changes=3 req_ids=20 materials=6 image_pairs levels=12 fonts=7 screenshots=5
-rubric=30 (V10/F12/Q8) assets=15 manifest_files=81
+rubric=30 (V10/F12/Q8) assets=15 manifest_files=82
 levels_copies_identical=true playwright_expected=6 unexpected=0
 PACK-COMPLETE
 EXIT=0

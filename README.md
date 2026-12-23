@@ -61,4 +61,4 @@ python tools/audit_origin.py    # genre=web_game levels=12 reused=0
 
 - 最终实际运行结果、命令退出码、截图与 Playwright 报告摘要集中列在 `06-proof/README.md` 与 `06-proof/ac1-task-package.md` 至 `ac5-original.md`；交付正文与本单 `REVIEW.md` 只引用这些真实记录。
 - 与提案的差异：12 关布局由“约束 + 种子化搜索 + BFS”生成而非纯手工逐格摆盘（数量、章节、尺寸、关卡主题与规则均兑现）；其余视觉素材、三色光、分光、撤销/重开、评级、续玩、单测/E2E、授权与审计均落地。正文候选如实说明，不宣称无法证实的商业级内容。
-- `sha256.txt` 覆盖源码、素材、文档、测试、工具与静态截图；不包含自身、登记表、依赖目录、构建产物与可重跑日志（原因见许可证声明）。`tools/verify_pack.py` 的通过表示目录、关键文件、交叉一致性与二元 rubric 完整，不替代买方验收。
+- `sha256.txt` 覆盖源码、素材、文档、测试、工具、静态截图与根 `.gitattributes` 共 82 个文件；不包含自身、登记表、依赖目录、构建产物与可重跑日志（原因见许可证声明）。根 `.gitattributes` 规定文本按 LF 写入 Git，PNG 与 woff2 按二进制处理，避免 Windows `core.autocrlf` 改变被哈希约束的字节。`tools/verify_pack.py` 的通过表示目录、关键文件、交叉一致性与二元 rubric 完整，不替代买方验收。
